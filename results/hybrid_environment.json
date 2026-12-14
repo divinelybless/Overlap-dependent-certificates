@@ -1,0 +1,39 @@
+{
+  "seed": 53219,
+  "graphs": 6,
+  "candidates": 16,
+  "budget": 4,
+  "strata": [
+    [
+      1,
+      "0.005"
+    ],
+    [
+      1,
+      "0.025"
+    ],
+    [
+      1,
+      "0.075"
+    ],
+    [
+      3,
+      "0.005"
+    ],
+    [
+      3,
+      "0.025"
+    ],
+    [
+      3,
+      "0.075"
+    ]
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "precision_dps": 50,
+  "repetitions": 1,
+  "threadpool_limit": 1,
+  "order": "Alternating by graph and stratum index"
+}

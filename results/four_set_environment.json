@@ -1,0 +1,10 @@
+{
+  "seed": 83621,
+  "python": "3.12.16",
+  "precision_dps": 50,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "timer": "time.perf_counter",
+  "repetitions": 1,
+  "order": "Alternating by graph and strength index"
+}

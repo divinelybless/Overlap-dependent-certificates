@@ -1,0 +1,7 @@
+group,band,cases,scalar,budget_box,overlap
+short_small,up_to_1pct,88,64,86,87
+short_small,over_1_to_3pct,48,13,32,32
+short_small,above_3pct,80,2,13,14
+other,up_to_1pct,110,24,76,78
+other,over_1_to_3pct,60,1,10,12
+other,above_3pct,100,0,0,0

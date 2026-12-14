@@ -1,0 +1,9 @@
+{
+  "python": "3.12.16",
+  "interval_decimal_digits": 50,
+  "operating_system": "Linux",
+  "architecture": "x86_64",
+  "timer": "time.perf_counter",
+  "repetitions_per_graph_strength_case": 1,
+  "protocol": "Paired methods with alternating order by graph and strength index."
+}
